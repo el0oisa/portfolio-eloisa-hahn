@@ -147,7 +147,14 @@ export function SiteShell({ children }: { children: ReactNode }) {
             ) : null}
           </ul>
         </div>
-      </footer>
+         <div className="mt-ds-xl flex justify-center">
+          <Link
+            to="/auth"
+            className="text-[10px] tracking-wider text-background/40 transition-colors hover:text-background/80"
+         >
+            Acesso administrativo
+          </Link>
+        </div>      </footer>
     </div>
   );
 }
